@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://partridge12.github.io/finance-insurance-resource-hub/sitemap.xml
