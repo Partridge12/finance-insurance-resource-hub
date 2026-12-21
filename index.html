@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light only">
+  <title>Finance &amp; Insurance Resource Hub — Curated Web Directory</title>
+  <meta name="description" content="Independent comparison guides and calculators for insurance, business financing, credit, savings, and LLC formation.">
+  <link rel="canonical" href="https://partridge12.github.io/finance-insurance-resource-hub/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Finance &amp; Insurance Resource Hub">
+  <meta property="og:description" content="Independent comparison guides and calculators for insurance, business financing, credit, savings, and LLC formation.">
+  <meta property="og:url" content="https://partridge12.github.io/finance-insurance-resource-hub/">
+  <style>
+    :root {
+      color-scheme: light only;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #15803d;
+      --accent-soft: #f0fdf4;
+      --accent-border: #bbf7d0;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 48px 0 40px;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .lead {
+      margin: 0;
+      max-width: 720px;
+      font-size: 17px;
+      color: var(--muted);
+    }
+    .meta-bar {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .meta-bar a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .meta-bar a:hover { text-decoration: underline; }
+    main {
+      padding: 40px 0 56px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover {
+      border-color: var(--accent-border);
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .tag {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+    .domain {
+      font-size: 12px;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      line-height: 1.35;
+    }
+    .card h2 a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .card h2 a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    .card p {
+      margin: 0 0 18px;
+      font-size: 14.5px;
+      color: var(--muted);
+      flex: 1;
+    }
+    .visit {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .visit:hover { text-decoration: underline; }
+    .related {
+      margin-top: 48px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+    .related h2 {
+      margin: 0 0 12px;
+      font-size: 16px;
+      color: var(--text);
+    }
+    .related ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+    }
+    .related a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 14.5px;
+      font-weight: 500;
+    }
+    .related a:hover { text-decoration: underline; }
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 24px 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="eyebrow">Open Resource Directory</span>
+      <h1>Finance &amp; Insurance Resource Hub</h1>
+      <p class="lead">Independent comparison guides and calculators for insurance, business financing, credit, savings, and LLC formation.</p>
+      <div class="meta-bar">
+        <span>17 independent web resources</span>
+        <span>Updated 2026-12-21</span>
+        <a href="https://github.com/Partridge12/finance-insurance-resource-hub" rel="noopener">View on GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="grid" aria-label="Resource Directory">
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Auto Insurance</span>
+            <span class="domain">autoinsurancequotes.app</span>
+          </div>
+          <h2><a href="https://autoinsurancequotes.app/" rel="noopener">Auto Insurance Quotes Compared for 2027 (50 States)</a></h2>
+          <p>Compare 2027 US auto insurance quotes across 10 major insurers with our 50-state benchmark estimator and coverage guide.</p>
+          <a class="visit" href="https://autoinsurancequotes.app/" rel="noopener">Visit autoinsurancequotes.app &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Credit &amp; Debt</span>
+            <span class="domain">balancetransfercreditcards.app</span>
+          </div>
+          <h2><a href="https://balancetransfercreditcards.app/" rel="noopener">Balance Transfer Credit Cards 2027: 0% APR &amp; Calculator</a></h2>
+          <p>Compare 2027 0% APR balance transfer cards up to 21 months, 3% vs 5% fees, and calculate exact payoff savings.</p>
+          <a class="visit" href="https://balancetransfercreditcards.app/" rel="noopener">Visit balancetransfercreditcards.app &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Auto Insurance</span>
+            <span class="domain">bestcarinsurance.app</span>
+          </div>
+          <h2><a href="https://bestcarinsurance.app/" rel="noopener">Best Car Insurance Companies Compared for 2027</a></h2>
+          <p>Compare the best 2027 US car insurance companies by driver profile: teens, seniors, military, bundling &amp; safe drivers.</p>
+          <a class="visit" href="https://bestcarinsurance.app/" rel="noopener">Visit bestcarinsurance.app &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Business Financing</span>
+            <span class="domain">businessloans.dev</span>
+          </div>
+          <h2><a href="https://businessloans.dev/" rel="noopener">Business Loans 2027: Commercial, Equipment &amp; Growth</a></h2>
+          <p>Compare 2027 commercial loans, equipment financing, factoring &amp; RBF. Convert factor rates to APR with our calculator.</p>
+          <a class="visit" href="https://businessloans.dev/" rel="noopener">Visit businessloans.dev &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Auto Insurance</span>
+            <span class="domain">cheapestcarinsurance.app</span>
+          </div>
+          <h2><a href="https://cheapestcarinsurance.app/" rel="noopener">Cheapest Car Insurance Companies Compared (2027)</a></h2>
+          <p>Compare 10 US car insurance companies for 2027: GEICO, Progressive, State Farm, USAA, Erie, Auto-Owners &amp; more.</p>
+          <a class="visit" href="https://cheapestcarinsurance.app/" rel="noopener">Visit cheapestcarinsurance.app &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">UK Vehicle Insurance</span>
+            <span class="domain">cheapestvehicleinsurance.co.uk</span>
+          </div>
+          <h2><a href="https://cheapestvehicleinsurance.co.uk/" rel="noopener">Cheapest Vehicle Insurance UK (2027) — Compare &amp; Save</a></h2>
+          <p>Compare 2027 UK vehicle insurance providers, test our savings-lever checklist, and cut car, van, and bike renewal costs.</p>
+          <a class="visit" href="https://cheapestvehicleinsurance.co.uk/" rel="noopener">Visit cheapestvehicleinsurance.co.uk &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Business Formation</span>
+            <span class="domain">createllconline.com</span>
+          </div>
+          <h2><a href="https://createllconline.com/" rel="noopener">Create an LLC Online 2027: Compare Top Services &amp; Fees</a></h2>
+          <p>Compare 18 LLC services and 50-state fees for 2027. Calculate 3-year costs.</p>
+          <a class="visit" href="https://createllconline.com/" rel="noopener">Visit createllconline.com &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Credit &amp; Debt</span>
+            <span class="domain">creditscoretracker.app</span>
+          </div>
+          <h2><a href="https://creditscoretracker.app/" rel="noopener">Credit Score Tracker &amp; What-If Simulator (2027)</a></h2>
+          <p>Track credit card utilization locally and simulate paydowns, limit increases, and streaks in our free 2027 tool.</p>
+          <a class="visit" href="https://creditscoretracker.app/" rel="noopener">Visit creditscoretracker.app &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Credit &amp; Debt</span>
+            <span class="domain">debtconsolidation.dev</span>
+          </div>
+          <h2><a href="https://debtconsolidation.dev/" rel="noopener">Debt Consolidation Loans 2027: Rates &amp; Break-Even Tool</a></h2>
+          <p>Compare 2027 debt consolidation lenders, Dec 2026 APRs, origination fees, and run your exact break-even loan math.</p>
+          <a class="visit" href="https://debtconsolidation.dev/" rel="noopener">Visit debtconsolidation.dev &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Credit &amp; Debt</span>
+            <span class="domain">debttracker.app</span>
+          </div>
+          <h2><a href="https://debttracker.app/" rel="noopener">Debt Tracker &amp; Payoff Calculator (2027)</a></h2>
+          <p>Track all debts locally and compare Debt Snowball vs Debt Avalanche payoff dates, interest saved, and CSV schedules.</p>
+          <a class="visit" href="https://debttracker.app/" rel="noopener">Visit debttracker.app &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Savings</span>
+            <span class="domain">highyieldsavingsaccount.app</span>
+          </div>
+          <h2><a href="https://highyieldsavingsaccount.app/" rel="noopener">High-Yield Savings Accounts 2027: APY Rates &amp; Calculator</a></h2>
+          <p>Compare 2027 high-yield savings APYs up to 4.20%–4.50%, $0 minimum banks, and calculate compound earnings vs 0.39%.</p>
+          <a class="visit" href="https://highyieldsavingsaccount.app/" rel="noopener">Visit highyieldsavingsaccount.app &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Home Insurance</span>
+            <span class="domain">homeinsurancequotes.app</span>
+          </div>
+          <h2><a href="https://homeinsurancequotes.app/" rel="noopener">Home Insurance Quotes &amp; Insurers Compared (2027)</a></h2>
+          <p>Compare 10 US homeowners insurance companies for 2027: State Farm, USAA, Chubb, Amica, Travelers, Lemonade &amp; more.</p>
+          <a class="visit" href="https://homeinsurancequotes.app/" rel="noopener">Visit homeinsurancequotes.app &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Auto Insurance</span>
+            <span class="domain">liabilitycarinsurance.app</span>
+          </div>
+          <h2><a href="https://liabilitycarinsurance.app/" rel="noopener">Liability Car Insurance &amp; 50-State Minimums (2027)</a></h2>
+          <p>Complete 2027 US 50-state minimum liability limits table, BI/PD coverage calculator, SR-22 guides &amp; insurer directory.</p>
+          <a class="visit" href="https://liabilitycarinsurance.app/" rel="noopener">Visit liabilitycarinsurance.app &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Home Finance</span>
+            <span class="domain">mortgagesimulation.dev</span>
+          </div>
+          <h2><a href="https://mortgagesimulation.dev/" rel="noopener">Mortgage Simulation 2027: Free Interactive Calculator</a></h2>
+          <p>Simulate 2027 mortgage payments with PITI, PMI auto-removal, extra principal, amortization charts, and CSV export.</p>
+          <a class="visit" href="https://mortgagesimulation.dev/" rel="noopener">Visit mortgagesimulation.dev &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Pet Insurance</span>
+            <span class="domain">petinsurance.dev</span>
+          </div>
+          <h2><a href="https://petinsurance.dev/" rel="noopener">Best Pet Insurance Companies Compared (2027)</a></h2>
+          <p>Compare 10 US pet insurance providers for 2027: Lemonade, Trupanion, Healthy Paws, Embrace, Spot, Figo, Fetch &amp; more.</p>
+          <a class="visit" href="https://petinsurance.dev/" rel="noopener">Visit petinsurance.dev &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Business Insurance</span>
+            <span class="domain">smallbusinessinsurance.app</span>
+          </div>
+          <h2><a href="https://smallbusinessinsurance.app/" rel="noopener">Small Business Insurance Compared for 2027 (8 Carriers)</a></h2>
+          <p>Compare 2027 US small business insurance across 8 verified carriers with our interactive coverage &amp; cost estimator.</p>
+          <a class="visit" href="https://smallbusinessinsurance.app/" rel="noopener">Visit smallbusinessinsurance.app &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Business Financing</span>
+            <span class="domain">smallbusinessloans.app</span>
+          </div>
+          <h2><a href="https://smallbusinessloans.app/" rel="noopener">Small Business Loans 2027: Compare SBA &amp; Main Street</a></h2>
+          <p>Compare 2027 SBA 7(a), 504, bank, and online small business loans. Use our calculator to estimate monthly payments.</p>
+          <a class="visit" href="https://smallbusinessloans.app/" rel="noopener">Visit smallbusinessloans.app &rarr;</a>
+        </article>
+      </section>
+
+      <nav class="related" aria-label="Related Resource Hubs">
+        <h2>Related Resource Hubs</h2>
+        <ul>
+          <li><a href="https://partridge12.github.io/awesome-ai-software-tools/" rel="noopener">Awesome AI &amp; Business Software Tools</a></li>
+          <li><a href="https://partridge12.github.io/free-online-utility-tools/" rel="noopener">Free Online Utility Tools</a></li>
+          <li><a href="https://partridge12.github.io/free-health-fitness-calculators/" rel="noopener">Free Health &amp; Fitness Calculators</a></li>
+          <li><a href="https://partridge12.github.io/local-travel-mobility-hub/" rel="noopener">Local Services, Travel &amp; Mobility Hub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Maintained in <a href="https://github.com/Partridge12/finance-insurance-resource-hub" rel="noopener">Partridge12/finance-insurance-resource-hub</a>. All links point directly to each tool or comparison guide.
+    </div>
+  </footer>
+</body>
+</html>
