@@ -4,7 +4,7 @@ Independent comparison guides and calculators for insurance, business financing,
 
 **Live Directory:** [https://partridge12.github.io/finance-insurance-resource-hub/](https://partridge12.github.io/finance-insurance-resource-hub/)
 
-## Included Resources (18)
+## Included Resources (19)
 
 - **[Auto Insurance Quotes Compared for 2027 (50 States)](https://autoinsurancequotes.app/)** (`Auto Insurance`) — Compare 2027 US auto insurance quotes across 10 major insurers with our 50-state benchmark estimator and coverage guide.
 - **[Balance Transfer Credit Cards 2027: 0% APR & Calculator](https://balancetransfercreditcards.app/)** (`Credit & Debt`) — Compare 2027 0% APR balance transfer cards up to 21 months, 3% vs 5% fees, and calculate exact payoff savings.
@@ -24,6 +24,7 @@ Independent comparison guides and calculators for insurance, business financing,
 - **[Small Business Insurance Compared for 2027 (8 Carriers)](https://smallbusinessinsurance.app/)** (`Business Insurance`) — Compare 2027 US small business insurance across 8 verified carriers with our interactive coverage & cost estimator.
 - **[Small Business Loans 2027: Compare SBA & Main Street](https://smallbusinessloans.app/)** (`Business Financing`) — Compare 2027 SBA 7(a), 504, bank, and online small business loans. Use our calculator to estimate monthly payments.
 - **[Term Life Insurance Calculator & Rate Comparison Guide](https://termlifeinsurance.dev/)** (`Life Insurance`) — Free interactive term life insurance rate and DIME coverage-needs calculators, age and term comparison tools, and side-by-side policy guides.
+- **[Business Credit Cards Rewards Calculator & Comparison Guide](https://businesscreditcards.dev/)** (`Business Credit`) — Free interactive business credit card rewards and cash-back calculator with side-by-side comparisons and reviews for LLCs, startups, travel rewards, 0% APR offers, and corporate cards.
 
 ## Related Resource Hubs
 
