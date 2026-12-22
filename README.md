@@ -4,7 +4,7 @@ Independent comparison guides and calculators for insurance, business financing,
 
 **Live Directory:** [https://partridge12.github.io/finance-insurance-resource-hub/](https://partridge12.github.io/finance-insurance-resource-hub/)
 
-## Included Resources (23)
+## Included Resources (24)
 
 - **[Auto Insurance Quotes Compared for 2027 (50 States)](https://autoinsurancequotes.app/)** (`Auto Insurance`) — Compare 2027 US auto insurance quotes across 10 major insurers with our 50-state benchmark estimator and coverage guide.
 - **[Balance Transfer Credit Cards 2027: 0% APR & Calculator](https://balancetransfercreditcards.app/)** (`Credit & Debt`) — Compare 2027 0% APR balance transfer cards up to 21 months, 3% vs 5% fees, and calculate exact payoff savings.
@@ -29,6 +29,7 @@ Independent comparison guides and calculators for insurance, business financing,
 - **[Commercial Auto & Fleet Insurance Rate Estimator](https://commercialautoinsurance.co/)** (`Commercial Auto`) — Free interactive commercial auto and fleet insurance rate estimator with coverage guides and policy comparisons for business vehicles, trucks, and commercial fleets.
 - **[Student Loan Refinance Savings & Payment Calculator](https://studentloanrefinance.co/)** (`Student Loans`) — Free interactive student loan refinance savings and monthly payment calculator with side-by-side lender comparisons and rate guides for borrowers.
 - **[Student Credit Cards Rewards & Credit-Builder Calculator](https://studentcreditcards.co/)** (`Student Credit`) — Free interactive student credit card rewards and credit-builder calculator with side-by-side comparisons of student cash-back, no-annual-fee, and starter credit cards.
+- **[Compare Car Insurance Side by Side — Savings & Deductible Calculator](https://comparecarinsurance.app/)** (`Auto Insurance`) — Compare US car insurance carriers side by side with an interactive savings & deductible calculator, carrier comparison matrix, and state coverage guides.
 
 ## Related Resource Hubs
 
