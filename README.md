@@ -4,7 +4,7 @@ Independent comparison guides and calculators for insurance, business financing,
 
 **Live Directory:** [https://partridge12.github.io/finance-insurance-resource-hub/](https://partridge12.github.io/finance-insurance-resource-hub/)
 
-## Included Resources (24)
+## Included Resources (27)
 
 - **[Auto Insurance Quotes Compared for 2027 (50 States)](https://autoinsurancequotes.app/)** (`Auto Insurance`) — Compare 2027 US auto insurance quotes across 10 major insurers with our 50-state benchmark estimator and coverage guide.
 - **[Balance Transfer Credit Cards 2027: 0% APR & Calculator](https://balancetransfercreditcards.app/)** (`Credit & Debt`) — Compare 2027 0% APR balance transfer cards up to 21 months, 3% vs 5% fees, and calculate exact payoff savings.
@@ -30,6 +30,9 @@ Independent comparison guides and calculators for insurance, business financing,
 - **[Student Loan Refinance Savings & Payment Calculator](https://studentloanrefinance.co/)** (`Student Loans`) — Free interactive student loan refinance savings and monthly payment calculator with side-by-side lender comparisons and rate guides for borrowers.
 - **[Student Credit Cards Rewards & Credit-Builder Calculator](https://studentcreditcards.co/)** (`Student Credit`) — Free interactive student credit card rewards and credit-builder calculator with side-by-side comparisons of student cash-back, no-annual-fee, and starter credit cards.
 - **[Compare Car Insurance Side by Side — Savings & Deductible Calculator](https://comparecarinsurance.app/)** (`Auto Insurance`) — Compare US car insurance carriers side by side with an interactive savings & deductible calculator, carrier comparison matrix, and state coverage guides.
+- **[Best High-Yield Savings Accounts (December 2026) — Compare 22 US APYs](https://highyieldsavingsaccount.co/)** (`Savings`) — Compare December 2026 US high-yield savings accounts, filter by $0 minimum, joint accounts, and FDIC coverage, and model earnings with an interactive APY compound calculator, 22 bank reviews, and 22 head-to-head comparisons.
+- **[SilverPrices.app — Silver Spot Price Charts, Gold/Silver Ratio & Melt Calculators](https://silverprices.app/)** (`Precious Metals`) — Track the XAG/USD silver spot price with interactive 1M, 1Y, 5Y, and all-time charts, the Gold-to-Silver Ratio, purity melt, weight, and coin calculators, and 16 bullion comparisons.
+- **[Gold Price Today (XAU/USD), Historical Charts & Melt Calculators](https://goldprices.dev/)** (`Precious Metals`) — Track the XAU/USD gold spot price with interactive 1M, 1Y, 5Y, and all-time charts, 50-day and 200-day moving averages, the Gold-to-Silver Ratio, karat, weight, and coin melt calculators, and 16 comparisons.
 
 ## Related Resource Hubs
 
